@@ -1,0 +1,82 @@
+# Smart Dustbin – Automatic Waste Segregation System
+
+## Project Overview
+
+The Smart Dustbin is an Arduino Uno-based automatic waste segregation system designed to separate waste into three categories: **Dry Waste, Wet Waste and Metal Waste**.
+
+The system uses an inductive metal sensor to identify metallic objects and a soil moisture sensor to detect moisture in waste. Based on the sensor readings, servo motors automatically direct the waste into the appropriate compartment.
+
+This project aims to encourage proper waste management, reduce manual segregation and promote smart waste disposal.
+
+## Objectives
+
+- To develop an automatic waste segregation system.
+- To identify dry, wet and metal waste.
+- To reduce manual handling of waste.
+- To improve waste management and recycling practices.
+- To develop an affordable and efficient smart dustbin.
+
+## Components Required
+
+| Component | Purpose |
+| Arduino Uno | Main controller |
+| Inductive Metal Sensor | Detects metallic waste |
+| Soil Moisture Sensor | Detects moisture in waste |
+| Servo Motors | Control waste sorting mechanism |
+| Breadboard | Circuit connections |
+| Jumper Wires | Electrical connections |
+| Battery Pack | Power supply |
+| Smart Dustbin Chassis | Physical structure |
+
+## Working Principle
+
+The smart dustbin works through an automatic waste detection and segregation process.
+
+1. Waste is placed in the dustbin's detection area.
+2. The inductive metal sensor checks whether the waste contains metal.
+3. If metal is detected, the Arduino activates the servo mechanism to direct it into the metal waste compartment.
+4. If metal is not detected, the soil moisture sensor checks the moisture level.
+5. If sufficient moisture is detected, the waste is classified as wet waste.
+6. If moisture is not detected above the set threshold, the waste is classified as dry waste.
+7. Servo motors move the sorting mechanism to direct the waste into the appropriate compartment.
+
+## Waste Classification
+
+| Waste Category | Detection Method |
+| Metal Waste | Inductive Metal Sensor |
+| Wet Waste | Soil Moisture Sensor |
+| Dry Waste | Remaining non-metallic waste with low moisture |
+
+## Key Features
+
+- Automatic waste detection.
+- Three-category waste segregation.
+- Metal detection using an inductive sensor.
+- Moisture-based wet and dry waste identification.
+- Servo motor-based sorting mechanism.
+- Arduino-controlled automation.
+
+## Applications
+
+- Schools and colleges.
+- Science exhibitions.
+- Smart homes.
+- Public waste collection areas.
+- Educational robotics projects.
+
+## Future Improvements
+
+- IoT-based waste monitoring.
+- Dustbin fill-level detection.
+- Mobile application integration.
+- Automatic notifications when the dustbin is full.
+- Solar-powered operation.
+- Improved waste detection accuracy.
+
+## Technologies Used
+
+- Arduino Uno
+- Embedded C/C++
+- Sensor-based automation
+- Servo motor control
+- Robotics
