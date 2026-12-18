@@ -1,0 +1,42 @@
+#include <Servo.h>
+
+const int metalPin = 8;
+const int rainPin = A0;
+
+Servo servoMetal;
+Servo servoWet;
+
+int rainThreshold = 500;
+
+void setup() {
+    Serial.begin(9600);
+
+    pinMode(metalPin, INPUT);
+
+    servoMetal.attach(9);
+    servoWet.attach(10);
+
+    servoMetal.write(0);
+    servoWet.write(0);
+}
+
+void loop() {
+    // Metal Detection Logic
+    if (digitalRead(metalPin) == LOW) {
+        servoMetal.write(90);
+        delay(3000);
+    } else {
+        servoMetal.write(0);
+    }
+
+    // Wet Waste Logic
+    int rainValue = analogRead(rainPin);
+    if (rainValue < rainThreshold) {
+        servoWet.write(90);
+        delay(3000);
+    } else {
+        servoWet.write(0);
+    }
+
+    delay(100);
+}
